@@ -5,7 +5,7 @@ about:
   links:
     - icon: github
       text: Github
-      href: https://github.com/polemecanique   # TODO: point to this site's repository
+      href: https://github.com/polemecanique/PoleMecanique_Seminars   
 format:
   html:
     page-layout: full
@@ -22,25 +22,22 @@ Organisers: Camilla Zolesi, Cholé Techens, [Alexandre Daby-Seesaram](https://al
 
 *No upcoming seminar has been announced yet.*
 
-<!--
-TEMPLATE: copy the block below (remove the comment markers) to announce a seminar.
-Put the related files in Resources/Documents/<year>/.
-For the card image, copy Resources/Templates/Com_Template.svg to Resources/Documents/<year>/Com_<Speaker>.svg and edit its texts.
+
 
 ::::: {.talk-card}
-### DDth of Month YYYY
+### 7th of January 2027
 
-**Title:** Title of the talk
+**Title:** TBA
  <br>
-**Speaker:** First Last (Laboratory, Institution)
+**Speaker:** Juliette Pierre (d'Alembert, Paris)
 
-![](Resources/Documents/YYYY/Com_Speaker.svg){width="50%" fig-align="center"}
+<!-- ![](Resources/Documents/YYYY/Com_Speaker.svg){width="50%" fig-align="center"} -->
 
 ::: {.button}
-[<iconify-icon icon="fa-file-text-o" aria-label="Abstract & Bio"></iconify-icon> Abstract & Bio](Resources/Documents/YYYY/Speaker.pdf){.button target="_blank"}
+[<iconify-icon icon="fa-file-text-o" aria-label="Abstract & Bio"></iconify-icon> Abstract & Bio](Resources/Documents/2027/TODO){.button target="_blank"}
 :::
 
 :::::
--->
+
 
 ![](Resources/Images/PoleMeca.jpg)
