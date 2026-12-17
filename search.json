@@ -1,5 +1,40 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Pôle Mécanique Seminars",
+    "section": "",
+    "text": "This website is the central hub for the Pôle Mécanique Seminars at Institut Polytechnique de Paris, Palaiseau.\nOrganisers: Camilla Zolesi, Cholé Techens, Alexandre Daby-Seesaram"
+  },
+  {
+    "objectID": "index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a626f6f6b2d61746c6173203e7d7d-welcome-to-the-pôle-mécanique-seminars",
+    "href": "index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a626f6f6b2d61746c6173203e7d7d-welcome-to-the-pôle-mécanique-seminars",
+    "title": "Pôle Mécanique Seminars",
+    "section": "",
+    "text": "This website is the central hub for the Pôle Mécanique Seminars at Institut Polytechnique de Paris, Palaiseau.\nOrganisers: Camilla Zolesi, Cholé Techens, Alexandre Daby-Seesaram"
+  },
+  {
+    "objectID": "index.html#upcoming-seminars",
+    "href": "index.html#upcoming-seminars",
+    "title": "Pôle Mécanique Seminars",
+    "section": "Upcoming seminar(s)",
+    "text": "Upcoming seminar(s)\n\n7th of January 2027\nTitle: TBA  Speaker: Juliette Pierre (d’Alembert, Paris)\n\n\n\n\n\n\n Abstract & Bio"
+  },
+  {
+    "objectID": "PastSeminarsArchive.html",
+    "href": "PastSeminarsArchive.html",
+    "title": "   Archive of past seminars",
+    "section": "",
+    "text": "Archive of past seminars\nPast seminars will be listed here."
+  },
+  {
+    "objectID": "Schedule.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a63616c656e6461722d64617973203e7d7d-schedule",
+    "href": "Schedule.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a63616c656e6461722d64617973203e7d7d-schedule",
+    "title": "Pôle Mécanique Seminars",
+    "section": "   Schedule",
+    "text": "Schedule\nThe seminar calendar will be published here soon."
+  },
+  {
     "objectID": "Misc.html",
     "href": "Misc.html",
     "title": "Writing",
@@ -21,45 +56,10 @@
     "text": "Figures editing\n\nMiscellaneous\n\nScientific drawing with inkscape monthly letter here.\nGood practices regarding figure formating\n\nColour science (Crameri et al. 2020) and colour map choices\n10 rules for better figures in scientific writting (Rougier et al. 2014)\nNice tool for plotting data in latex: PGFplot"
   },
   {
-    "objectID": "PastSeminarsArchive.html",
-    "href": "PastSeminarsArchive.html",
-    "title": "   Archive of past seminars",
-    "section": "",
-    "text": "Archive of past seminars\nPast seminars will be listed here."
-  },
-  {
-    "objectID": "Schedule.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a63616c656e6461722d64617973203e7d7d-schedule",
-    "href": "Schedule.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a63616c656e6461722d64617973203e7d7d-schedule",
-    "title": "Pôle Mécanique Seminars",
-    "section": "   Schedule",
-    "text": "Schedule\nThe seminar calendar will be published here soon."
-  },
-  {
     "objectID": "Invitations.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a706572736f6e2d6368616c6b626f617264203e7d7d-solicitations-for-speakers",
     "href": "Invitations.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a706572736f6e2d6368616c6b626f617264203e7d7d-solicitations-for-speakers",
     "title": "Pôle Mécanique Seminars",
     "section": "   Solicitations for speakers",
     "text": "Solicitations for speakers\nIf you would like to invite a speaker, please contact the organisers  with the following information:\n\nName of the guest speaker\nLaboratory and institution/university\nYour name, lab (as the host)\nScheduling constraints"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Pôle Mécanique Seminars",
-    "section": "",
-    "text": "This website is the central hub for the Pôle Mécanique Seminars at Institut Polytechnique de Paris, Palaiseau.\nOrganisers: Camilla Zolesi, Cholé Techens, Alexandre Daby-Seesaram"
-  },
-  {
-    "objectID": "index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a626f6f6b2d61746c6173203e7d7d-welcome-to-the-pôle-mécanique-seminars",
-    "href": "index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206661362d736f6c69643a626f6f6b2d61746c6173203e7d7d-welcome-to-the-pôle-mécanique-seminars",
-    "title": "Pôle Mécanique Seminars",
-    "section": "",
-    "text": "This website is the central hub for the Pôle Mécanique Seminars at Institut Polytechnique de Paris, Palaiseau.\nOrganisers: Camilla Zolesi, Cholé Techens, Alexandre Daby-Seesaram"
-  },
-  {
-    "objectID": "index.html#upcoming-seminars",
-    "href": "index.html#upcoming-seminars",
-    "title": "Pôle Mécanique Seminars",
-    "section": "Upcoming seminar(s)",
-    "text": "Upcoming seminar(s)\n\n7th of January 2027\nTitle: TBA  Speaker: Juliette Pierre (d’Alembert, Paris)\n\n\n Abstract & Bio"
   }
 ]
