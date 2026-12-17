@@ -37,8 +37,8 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="1.2283369"
-     inkscape:cx="821.02884"
-     inkscape:cy="460.37859"
+     inkscape:cx="821.84293"
+     inkscape:cy="460.37858"
      inkscape:window-width="3008"
      inkscape:window-height="1634"
      inkscape:window-x="1800"
@@ -949,12 +949,12 @@
        id="rect138" /><text
        id="date"
        class="sans"
-       x="80"
+       x="103.94758"
        y="205"
-       font-size="19"
+       font-size="19px"
        font-weight="700"
        letter-spacing="1.2"
-       fill="#286EE6">THU 15 JANUARY 2027 · 14:00</text><text
+       fill="#286ee6">THU 7 JANUARY 2027 · 14:00</text><text
        id="title"
        class="serif"
        font-size="56px"
@@ -1000,7 +1000,7 @@
        style="font-size:50.6667px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect143);display:inline;fill:#170e39;fill-opacity:0.968627;stroke:#170e39;stroke-width:3.77953;stroke-opacity:0.968627"><tspan
          x="299.5918"
          y="543.43419"
-         id="tspan1">b</tspan></text></g><!-- ===== Speaker photo (EDIT) ===== --><g
+         id="tspan2">b</tspan></text></g><!-- ===== Speaker photo (EDIT) ===== --><g
      id="speaker-photo"><circle
        cx="985"
        cy="405"
