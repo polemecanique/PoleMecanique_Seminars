@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://polemecanique.github.io/PoleMecanique_Seminars/Schedule.html</loc>
-    <lastmod>2026-12-17T15:11:03.414Z</lastmod>
-  </url>
-  <url>
     <loc>https://polemecanique.github.io/PoleMecanique_Seminars/Misc.html</loc>
-    <lastmod>2026-12-17T15:11:03.380Z</lastmod>
+    <lastmod>2026-12-17T15:24:17.442Z</lastmod>
   </url>
   <url>
     <loc>https://polemecanique.github.io/PoleMecanique_Seminars/PastSeminarsArchive.html</loc>
-    <lastmod>2026-12-17T15:11:03.380Z</lastmod>
+    <lastmod>2026-12-17T15:24:17.442Z</lastmod>
   </url>
   <url>
-    <loc>https://polemecanique.github.io/PoleMecanique_Seminars/index.html</loc>
-    <lastmod>2026-12-17T15:11:03.474Z</lastmod>
+    <loc>https://polemecanique.github.io/PoleMecanique_Seminars/Schedule.html</loc>
+    <lastmod>2026-12-17T15:24:17.478Z</lastmod>
   </url>
   <url>
     <loc>https://polemecanique.github.io/PoleMecanique_Seminars/Invitations.html</loc>
-    <lastmod>2026-12-17T15:11:03.379Z</lastmod>
+    <lastmod>2026-12-17T15:24:17.442Z</lastmod>
+  </url>
+  <url>
+    <loc>https://polemecanique.github.io/PoleMecanique_Seminars/index.html</loc>
+    <lastmod>2026-12-17T15:24:17.490Z</lastmod>
   </url>
 </urlset>
