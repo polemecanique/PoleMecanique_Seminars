@@ -25,9 +25,9 @@ $body-bg:    #FFFFFF;
 $body-color: $ipp-black;
 $link-color: $ipp-blue;
 
-$navbar-bg: $ipp-black;
+$navbar-bg: $ipp-blue;
 $navbar-fg: #FFFFFF;
-$navbar-hl: $ipp-lightblue;
+$navbar-hl: #FFFFFF;
 
 $footer-bg: $ipp-black;
 $footer-fg: #FFFFFF;
@@ -68,7 +68,6 @@ main.content h2 {
   background-position: center;
   display: flex;
   align-items: center;
-  border-bottom: 4px solid $ipp-blue;
 }
 
 .navbar-logo {
@@ -82,9 +81,18 @@ main.content h2 {
   font-size: 1.35rem;
 }
 
+.navbar .nav-link,
+.navbar .navbar-title {
+  color: #FFFFFF !important;
+}
+
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
-  color: $ipp-lightblue !important;
+  color: #FFFFFF !important;
+  text-decoration: underline;
+  text-decoration-color: $ipp-yellow;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
 }
 
 // Rounded buttons

@@ -16,7 +16,7 @@ format:
 
 This website is the central hub for the **Pôle Mécanique Seminars** at Institut Polytechnique de Paris, Palaiseau.
 
-Organisers: *to be announced*
+Organisers: Camilla Zolesi, Cholé Techens, [Alexandre Daby-Seesaram](https://alexandredabyseesaram.github.io/)
 
 ## Upcoming seminar(s)
 
@@ -25,6 +25,7 @@ Organisers: *to be announced*
 <!--
 TEMPLATE: copy the block below (remove the comment markers) to announce a seminar.
 Put the related files in Resources/Documents/<year>/.
+For the card image, copy Resources/Templates/Com_Template.svg to Resources/Documents/<year>/Com_<Speaker>.svg and edit its texts.
 
 ::::: {.talk-card}
 ### DDth of Month YYYY
