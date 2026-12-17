@@ -1,0 +1,30 @@
+/* css styles shared by light and dark themes */
+
+a:link,
+a:visited,
+a:active {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Institut Polytechnique de Paris palette (brand guidelines 2025) */
+.important     { color: #E60050; }
+.ipp_black     { color: #1D1D1B; }
+.ipp_blue      { color: #286EE6; }
+.ipp_yellow    { color: #F0B441; }
+.ipp_red       { color: #E60050; }
+.ipp_green     { color: #96BE3C; }
+.ipp_violet    { color: #913CFF; }
+.ipp_lightblue { color: #5FB9EB; }
+
+/* legacy ENSTA classes kept for backward compatibility */
+.dark_blue    { color: #170F39; }
+.ensta_blue   { color: #3A46F5; }
+.ensta_orange { color: #EF878D; }
+.ensta_green  { color: #3E8066; }
+.ensta_cyan   { color: #3B7698; }
+.ensta_indigo { color: #5A5AAE; }
+.ensta_purple { color: #9F5EAF; }
+.ensta_pink   { color: #E688F8; }
