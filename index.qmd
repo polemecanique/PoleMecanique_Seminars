@@ -28,7 +28,7 @@ Organisers: Camilla Zolesi, Cholé Techens, [Alexandre Daby-Seesaram](https://al
  <br>
 **Speaker:** Juliette Pierre (d'Alembert, Paris)
 
-<!-- ![](Resources/Documents/YYYY/Com_Speaker.svg){width="50%" fig-align="center"} -->
+![](Resources/Documents/Cards/2027/Com_J_Pierre.svg){width="50%" fig-align="center"}
 
 ::: {.button}
 [<iconify-icon icon="fa-file-text-o" aria-label="Abstract & Bio"></iconify-icon> Abstract & Bio](Resources/Documents/2027/TODO){.button target="_blank"}
