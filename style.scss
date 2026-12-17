@@ -1,0 +1,150 @@
+/*-- scss:defaults --*/
+// Pôle Mécanique Seminars, light theme
+// Colours and fonts from the Institut Polytechnique de Paris brand guidelines (2025)
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Crimson+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+// IP Paris palette
+$ipp-black:     #1D1D1B;
+$ipp-blue:      #286EE6;
+$ipp-yellow:    #F0B441;
+$ipp-red:       #E60050;
+$ipp-green:     #96BE3C;
+$ipp-violet:    #913CFF;
+$ipp-lightblue: #5FB9EB;
+
+// Bootstrap / Quarto variables
+$primary:   $ipp-blue;
+$secondary: $ipp-black;
+$success:   $ipp-green;
+$info:      $ipp-lightblue;
+$warning:   $ipp-yellow;
+$danger:    $ipp-red;
+
+$body-bg:    #FFFFFF;
+$body-color: $ipp-black;
+$link-color: $ipp-blue;
+
+$navbar-bg: $ipp-black;
+$navbar-fg: #FFFFFF;
+$navbar-hl: $ipp-lightblue;
+
+$footer-bg: $ipp-black;
+$footer-fg: #FFFFFF;
+
+$font-family-sans-serif: "Archivo", Arial, sans-serif;
+$headings-font-family:   "Crimson Pro", Georgia, serif;
+$headings-font-weight:   600;
+$toc-color: $ipp-blue;
+
+/*-- scss:rules --*/
+
+body {
+  font-weight: 380;
+  font-size: medium;
+  text-align: justify;
+}
+
+h1, h2, h3, h4 {
+  color: $ipp-black;
+  font-family: $headings-font-family;
+}
+
+// Accent bar under section titles, IP Paris style
+main.content h1,
+main.content h2 {
+  &::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 4px;
+    margin-top: 0.35rem;
+    background-color: $ipp-blue;
+  }
+}
+
+.navbar {
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  border-bottom: 4px solid $ipp-blue;
+}
+
+.navbar-logo {
+  height: 2em;
+  max-height: 50px;
+}
+
+.navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 600;
+  font-size: 1.35rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: $ipp-lightblue !important;
+}
+
+// Rounded buttons
+.button {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  a.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    background-color: $ipp-blue;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s, box-shadow 0.3s;
+
+    &:hover {
+      background-color: $ipp-black;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      text-decoration: none;
+    }
+
+    &:active {
+      background-color: $ipp-black;
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    span.button-text {
+      margin-left: 0.5rem;
+    }
+  }
+}
+
+// Seminar card
+.talk-card {
+  border: 1px solid rgba(29, 29, 27, 0.12);
+  border-left: 6px solid $ipp-blue;
+  padding: 0.25rem 1.25rem 0.75rem;
+  margin-bottom: 1.5rem;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(29, 29, 27, 0.08);
+  background-color: #FFFFFF;
+
+  h3 {
+    color: $ipp-blue;
+  }
+}
+
+// About page (marquee)
+div.quarto-about-trestles {
+  background-color: var(--bs-body-bg) !important;
+  margin-top: 60vh;
+  padding: 15vw;
+}
+
+.nav-footer {
+  border-top: 4px solid $ipp-blue;
+  a { color: $ipp-lightblue; }
+}

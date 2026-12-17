@@ -1,0 +1,31 @@
+---
+format:
+  html:
+    page-layout: full
+---
+
+# {{< iconify fa6-solid:clock-rotate-left >}} &nbsp; Archive of past seminars
+
+*Past seminars will be listed here.*
+
+<!--
+TEMPLATE: add one "## YYYY - YYYY" section per academic year (most recent first),
+then move each seminar's card from the home page here once it has taken place.
+
+## YYYY - YYYY
+
+::::: {.talk-card}
+### DDth of Month YYYY
+
+**Title:** Title of the talk
+ <br>
+**Speaker:** First Last (Laboratory, Institution)
+
+![](Resources/Documents/YYYY/Com_Speaker.svg){width="50%" fig-align="center"}
+
+::: {.button}
+[<iconify-icon icon="fa-file-text-o" aria-label="Abstract & Bio"></iconify-icon> Abstract & Bio](Resources/Documents/YYYY/Speaker.pdf){.button target="_blank"}
+:::
+
+:::::
+-->

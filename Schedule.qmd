@@ -1,0 +1,27 @@
+---
+format:
+  html:
+    page-layout: full
+---
+
+:::: {style='margin-top: 3em;'}
+::::
+
+## {{< iconify fa6-solid:calendar-days >}} &nbsp; Schedule
+
+*The seminar calendar will be published here soon.*
+
+<!--
+TEMPLATE: replace CALENDAR_ICS_URL and CALENDAR_HTML_URL with the published calendar links
+(e.g. Outlook > Settings > Calendar > Shared calendars > Publish a calendar).
+
+You can subscribe to the calendar using [this link](CALENDAR_ICS_URL) or simply browse the planned seminars on the widget below.
+
+<iframe src="CALENDAR_HTML_URL"
+        style="border: 0"
+        width="100%"
+        height="600"
+        frameborder="0"
+        scrolling="no">
+</iframe>
+-->

@@ -1,0 +1,57 @@
+################################################################################
+###                                                                          ###
+### Pôle Mécanique Seminars                                                  ###
+###                                                                          ###
+### Institut Polytechnique de Paris, Palaiseau, France                       ###
+###                                                                          ###
+################################################################################
+
+project:
+  resources:
+    - "Resources/Documents"
+  type: website
+  output-dir: public
+website:
+  title: "Pôle Mécanique Seminars"
+  # TODO: set to the final GitHub Pages address of this site
+  site-url: https://polemecanique.github.io/PoleMecanique_Seminars/
+  description: "Pôle Mécanique Seminars @ Institut Polytechnique de Paris"
+  favicon: "Resources/Images/PoleMeca.png"
+  navbar:
+    logo: "Resources/Images/Logotype_IPP_X_ENSTA.svg"
+    title: "Pôle Mécanique Seminars"
+    right:
+      - href: index.qmd
+        text: Home
+      - href: Invitations.qmd
+        text: Invitations
+      - href: Schedule.qmd
+        text: Schedule
+      - href: PastSeminarsArchive.qmd
+        text: Archive
+      - href: Misc.qmd
+        text: Miscellaneous
+      - href: "https://polemecanique.github.io"
+        text: Pôle Mécanique
+  page-footer:
+    left: "© Pôle Mécanique Seminars, Institut Polytechnique de Paris"
+    right:
+      - text: Pôle Mécanique
+        href: "https://polemecanique.github.io"
+      - text: IP Paris
+        href: "https://www.ip-paris.fr"
+
+  # announcement:
+  #   icon: info-circle
+  #   dismissable: true
+  #   content: "**Next seminar** - ..."
+  #   type: light
+  #   position: below-navbar
+
+format:
+  html:
+    theme:
+      light: [flatly, style.scss]
+      dark: [darkly, style_dark.scss]
+    css: styles.css
+    toc: true

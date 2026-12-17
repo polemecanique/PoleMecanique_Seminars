@@ -1,0 +1,45 @@
+---
+toc: false
+about:
+  template: marquee
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/polemecanique   # TODO: point to this site's repository
+format:
+  html:
+    page-layout: full
+    pagetitle: "Pôle Mécanique Seminars"
+---
+
+## {{< iconify fa6-solid:book-atlas >}} &nbsp; Welcome to the Pôle Mécanique Seminars!
+
+This website is the central hub for the **Pôle Mécanique Seminars** at Institut Polytechnique de Paris, Palaiseau.
+
+Organisers: *to be announced*
+
+## Upcoming seminar(s)
+
+*No upcoming seminar has been announced yet.*
+
+<!--
+TEMPLATE: copy the block below (remove the comment markers) to announce a seminar.
+Put the related files in Resources/Documents/<year>/.
+
+::::: {.talk-card}
+### DDth of Month YYYY
+
+**Title:** Title of the talk
+ <br>
+**Speaker:** First Last (Laboratory, Institution)
+
+![](Resources/Documents/YYYY/Com_Speaker.svg){width="50%" fig-align="center"}
+
+::: {.button}
+[<iconify-icon icon="fa-file-text-o" aria-label="Abstract & Bio"></iconify-icon> Abstract & Bio](Resources/Documents/YYYY/Speaker.pdf){.button target="_blank"}
+:::
+
+:::::
+-->
+
+![](Resources/Images/PoleMeca.jpg)
